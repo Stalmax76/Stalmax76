@@ -7,7 +7,8 @@
 <h1 align="center">👋 Hi, I'm <span style="color:#4da6ff;">Vasyl</span> — Frontend Developer & UI/UX Engineer</h1>
 
 <p align="center">
-  I build fast, accessible, and visually polished web interfaces with a strong focus on architecture, performance, and clean modular code.
+I build fast, accessible, and visually polished web interfaces with a strong focus on architecture, performance, and clean modular code. I believe that clarity in code and clarity in design go hand in hand.
+My goal is to build interfaces that feel effortless — both for users and for developers who maintain them.
 </p>
 
 ---
