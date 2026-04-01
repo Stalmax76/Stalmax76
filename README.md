@@ -64,8 +64,8 @@ Personal portfolio built with HTML, SCSS, JS, Vite, and GSAP.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Stalmax76&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stalmax76&layout=compact&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Stalmax76&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Stalmax76&layout=compact&theme=tokyonight" height="160" />
 </p>
 
 ---
